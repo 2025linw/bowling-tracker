@@ -1,8 +1,11 @@
 # DevEnv Config Files
-**/.vscode
+.vscode/**
+!.vscode/settings.json
+
 
 # Environment Files
-**/.env
+**.env**
+!.env.template
 
 # Log Files
 **/*.log
@@ -10,8 +13,10 @@
 # MacOS Files
 **/.DS_Store
 
-# Compilation targets (TODO: remove after refactor)
-/target
+# Compilation targets
+target
+dist
+build
 
 # Node dependencies
 node_modules
