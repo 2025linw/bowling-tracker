@@ -1,0 +1,126 @@
+{
+  "expo": {
+    "name": "Bowling Tracker",
+    "slug": "bowling-tracker",
+    "version": "0.0.1",
+    "orientation": "portrait",
+    "icon": "./assets/images/icon.png",
+    "scheme": "bowlingtracker",
+    "userInterfaceStyle": "automatic",
+    "ios": {
+      "icon": "./assets/expo.icon",
+      "bundleIdentifier": "com.saphydev.bowlingtracker",
+      "infoPlist": {
+        "ITSAppUsesNonExemptEncryption": false
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#E6F4FE",
+        "foregroundImage": "./assets/images/android-icon-foreground.png",
+        "backgroundImage": "./assets/images/android-icon-background.png",
+        "monochromeImage": "./assets/images/android-icon-monochrome.png"
+      },
+      "package": "com.saphydev.bowlingtracker",
+      "predictiveBackGestureEnabled": false
+    },
+    "web": {
+      "output": "server",
+      "favicon": "./assets/images/favicon.png"
+    },
+    "plugins": [
+      [
+        "expo-router",
+        {
+          "headers": {
+            "Cross-Origin-Embedder-Policy": "credentialless",
+            "Cross-Origin-Opener-Policy": "same-origin"
+          }
+        }
+      ],
+      [
+        "expo-splash-screen",
+        {
+          "backgroundColor": "#208AEF",
+          "image": "./assets/images/splash-icon.png",
+          "imageWidth": 76
+        }
+      ],
+      [
+        "expo-sqlite",
+        {
+          "enableFTS": false
+        }
+      ],
+      [
+        "expo-font",
+        {
+          "android": {
+            "fonts": [
+              {
+                "fontFamily": "Inter",
+                "path": "./assets/fonts/Inter-VariableFont_opsz,wght.ttf",
+                "fontDefinitions": [
+                  {
+                    "weight": 400
+                  },
+                  {
+                    "weight": 500
+                  },
+                  {
+                    "weight": 600
+                  },
+                  {
+                    "weight": 700
+                  }
+                ]
+              },
+              {
+                "fontFamily": "Inter",
+                "path": "./assets/fonts/Inter-Italic-VariableFont_opsz,wght.ttf",
+                "fontDefinitions": [
+                  {
+                    "weight": 400,
+                    "style": "italic"
+                  },
+                  {
+                    "weight": 500,
+                    "style": "italic"
+                  },
+                  {
+                    "weight": 600,
+                    "style": "italic"
+                  },
+                  {
+                    "weight": 700,
+                    "style": "italic"
+                  }
+                ]
+              }
+            ]
+          },
+          "ios": {
+            "fonts": [
+              "./assets/fonts/Inter-VariableFont_opsz,wght.ttf",
+              "./assets/fonts/Inter-Italic-VariableFont_opsz,wght.ttf"
+            ]
+          }
+        }
+      ]
+    ],
+    "experiments": {
+      "typedRoutes": true,
+      "reactCompiler": true
+    },
+    "extra": {
+      "router": {
+        "asyncRoutes": {
+          "web": true
+        }
+      },
+      "eas": {
+        "projectId": "58591008-7dbe-4b0c-a2c6-62d8cbc14749"
+      }
+    }
+  }
+}
